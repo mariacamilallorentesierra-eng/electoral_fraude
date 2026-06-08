@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    container_name: e14_fraude_electoral
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - NODE_ENV=test
+    tty: true
+    stdin_open: true
+    command: sh
